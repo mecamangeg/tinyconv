@@ -17,6 +17,7 @@ class KnownValues(unittest.TestCase):
         self.check(12, "in", "ft", 1)
         self.check(1, "yd", "cm", 91.44)
         self.check(1, "fur", "yd", 220)
+        self.check(1, "nmi", "m", 1852)
 
     def test_mass(self):
         self.check(1, "lb", "g", 453.59237)
