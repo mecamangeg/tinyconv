@@ -50,6 +50,13 @@
       "offset": 0.0
     },
     {
+      "symbol": "fur",
+      "name": "furlong",
+      "category": "length",
+      "factor": 201.168,
+      "offset": 0.0
+    },
+    {
       "symbol": "mi",
       "name": "mile",
       "category": "length",

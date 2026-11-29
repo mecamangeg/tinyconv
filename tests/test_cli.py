@@ -26,9 +26,9 @@ class Cli(unittest.TestCase):
         self.assertEqual(out.strip(), "5 km = 3.10686 mi")
 
     def test_unknown_unit_exits_2(self):
-        code, _, err = run("1", "furlong", "m")
+        code, _, err = run("1", "parsec", "m")
         self.assertEqual(code, 2)
-        self.assertIn("unknown unit: furlong", err)
+        self.assertIn("unknown unit: parsec", err)
 
     def test_names_case_insensitive(self):
         code, out, _ = run("5", "Kilometre", "MILE")
