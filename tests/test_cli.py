@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tinyconv import units
+from tinyconv import __version__, units
 from tinyconv.__main__ import main
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,6 +20,14 @@ def run(*argv):
 
 
 class Cli(unittest.TestCase):
+    def test_version(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), self.assertRaises(SystemExit) as cm:
+            main(["--version"])
+        self.assertEqual(cm.exception.code, 0)
+        self.assertEqual(out.getvalue().strip(), f"tinyconv {__version__}")
+        self.assertEqual(__version__, "0.1.0")
+
     def test_convert(self):
         code, out, _ = run("5", "km", "mi")
         self.assertEqual(code, 0)
