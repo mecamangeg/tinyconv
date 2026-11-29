@@ -36,6 +36,7 @@ UNITS = [
     Unit("g", "gram", "mass", 0.001),
     Unit("lb", "pound", "mass", 0.45359237),
     Unit("oz", "ounce", "mass", 0.028349523125),
+    Unit("st", "stone", "mass", 6.35029318),
     # volume, base: litre
     Unit("L", "litre", "volume", 1.0),
     Unit("mL", "millilitre", "volume", 0.001),

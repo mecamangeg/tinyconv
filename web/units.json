@@ -85,6 +85,13 @@
       "offset": 0.0
     },
     {
+      "symbol": "st",
+      "name": "stone",
+      "category": "mass",
+      "factor": 6.35029318,
+      "offset": 0.0
+    },
+    {
       "symbol": "L",
       "name": "litre",
       "category": "volume",
