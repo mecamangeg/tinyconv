@@ -26,7 +26,7 @@ The web page lives in `web/`. Serve that folder (`make serve`, then open http://
 
 | Category | Units |
 |---|---|
-| length | m, km, cm, mm, in, ft, yd, fur, mi |
+| length | m, km, cm, mm, in, ft, yd, fur, mi, nmi |
 | mass | kg, g, lb, oz, st |
 | volume | L, mL, m3, gal, cup, floz |
 | temperature | K, C, F |

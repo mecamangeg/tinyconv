@@ -32,6 +32,7 @@ UNITS = [
     Unit("yd", "yard", "length", 0.9144),
     Unit("fur", "furlong", "length", 201.168),
     Unit("mi", "mile", "length", 1609.344),
+    Unit("nmi", "nautical mile", "length", 1852.0),
     # mass, base: kilogram
     Unit("kg", "kilogram", "mass", 1.0),
     Unit("g", "gram", "mass", 0.001),

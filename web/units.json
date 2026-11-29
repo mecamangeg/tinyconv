@@ -64,6 +64,13 @@
       "offset": 0.0
     },
     {
+      "symbol": "nmi",
+      "name": "nautical mile",
+      "category": "length",
+      "factor": 1852.0,
+      "offset": 0.0
+    },
+    {
       "symbol": "kg",
       "name": "kilogram",
       "category": "mass",
