@@ -4,7 +4,7 @@ import difflib
 import json
 import sys
 
-from . import units
+from . import __version__, units
 
 
 def resolve(text: str) -> str:
@@ -40,6 +40,8 @@ def main(argv=None) -> int:
     p.add_argument("dst", nargs="?", help="the unit to convert to, for example mi")
     p.add_argument("--export-json", metavar="FILE", help="write the unit table for the web page and exit")
     p.add_argument("--list", action="store_true", help="list the units by category and exit")
+    p.add_argument("--version", action="version", version=f"tinyconv {__version__}",
+                   help="print the version and exit")
     args = p.parse_args(argv)
 
     if args.list:
