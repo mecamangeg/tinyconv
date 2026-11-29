@@ -20,6 +20,8 @@ class KnownValues(unittest.TestCase):
     def test_mass(self):
         self.check(1, "lb", "g", 453.59237)
         self.check(16, "oz", "lb", 1)
+        self.check(1, "st", "lb", 14)
+        self.check(1, "st", "kg", 6.35029318)
 
     def test_volume(self):
         self.check(1, "m3", "L", 1000)
