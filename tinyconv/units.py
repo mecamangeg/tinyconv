@@ -30,6 +30,7 @@ UNITS = [
     Unit("in", "inch", "length", 0.0254),
     Unit("ft", "foot", "length", 0.3048),
     Unit("yd", "yard", "length", 0.9144),
+    Unit("fur", "furlong", "length", 201.168),
     Unit("mi", "mile", "length", 1609.344),
     # mass, base: kilogram
     Unit("kg", "kilogram", "mass", 1.0),
