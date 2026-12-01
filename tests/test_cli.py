@@ -79,6 +79,19 @@ class WebTable(unittest.TestCase):
         with open(ROOT / "web" / "units.json", encoding="utf-8") as f:
             self.assertEqual(json.load(f), units.as_json_data())
 
+    def test_rate_line_is_wired(self):
+        """The one-unit rate line exists and is refreshed by show(), which every change calls."""
+        html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+        js = (ROOT / "web" / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="rate"', html)
+        self.assertIn('$("rate").textContent', js)
+        show = js[js.index("function show()"):js.index("function pickCategory")]
+        self.assertIn('$("rate")', show)
+        self.assertIn("convert(1, a, b)", show)
+        # category, unit changes and swap all go through show()
+        self.assertIn('addEventListener("change", show)', js)
+        self.assertGreaterEqual(js.count("show();"), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

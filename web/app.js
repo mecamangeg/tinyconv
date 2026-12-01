@@ -22,6 +22,7 @@ function show() {
   const value = parseFloat($("value").value);
   const a = UNITS.find((u) => u.symbol === $("src").value);
   const b = UNITS.find((u) => u.symbol === $("dst").value);
+  $("rate").textContent = a && b ? `1 ${a.symbol} = ${Number(convert(1, a, b).toPrecision(6))} ${b.symbol}` : "";
   if (!a || !b || Number.isNaN(value)) {
     $("result").textContent = "";
     return;

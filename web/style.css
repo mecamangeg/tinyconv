@@ -55,3 +55,4 @@ output {
   color: var(--accent);
 }
 #error { color: #b3261e; }
+.rate { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
