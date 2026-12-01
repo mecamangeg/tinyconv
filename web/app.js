@@ -24,9 +24,11 @@ function show() {
   const b = UNITS.find((u) => u.symbol === $("dst").value);
   if (!a || !b || Number.isNaN(value)) {
     $("result").textContent = "";
+    $("rate").textContent = "";
     return;
   }
   const r = convert(value, a, b);
+  $("rate").textContent = `1 ${a.symbol} = ${Number(convert(1, a, b).toPrecision(6))} ${b.symbol}`;
   $("result").textContent = `${value} ${a.symbol} = ${Number(r.toPrecision(6))} ${b.symbol}`;
 }
 
